@@ -1,1 +1,1 @@
-Welcome to the IT-Knowledge-Base wiki!
+Welcome to the IT-Knowledge-Base for software support at Prime Corporate Services. 
